@@ -1,0 +1,19 @@
+{
+  "name": "shop-handshake",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "shop": "ALLOW_LOCAL=1 tsx src/shop.ts",
+    "platform": "tsx src/platform.ts",
+    "discover": "tsx src/discover.ts",
+    "checkout": "tsx src/checkout.ts",
+    "authority": "tsx src/check-authority.ts",
+    "check": "tsc"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.18",
+    "typescript": "^7.1.2"
+  }
+}
